@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <VREAndroids.AndroidGeneDef ParentName="VREA_SubroutineBase">
+    <defName>VREAC_FastCharge</defName>
+    <label>fast charging</label>
+    <description>Androids with this subroutine recharge at an android stand twice as fast.</description>
+    <iconPath>VREAC/Gene_FastCharge</iconPath>
+    <displayOrderInCategory>30</displayOrderInCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-3</biostatMet>
+    <exclusionTags>
+      <li>VREAC_ChargeSpeed</li>
+    </exclusionTags>
+  </VREAndroids.AndroidGeneDef>
+
+  <VREAndroids.AndroidGeneDef ParentName="VREA_SubroutineBase">
+    <defName>VREAC_SlowCharge</defName>
+    <label>slow charging</label>
+    <description>Androids with this subroutine recharge at an android stand twice as slowly, freeing up resources for other systems.</description>
+    <iconPath>VREAC/Gene_SlowCharge</iconPath>
+    <displayOrderInCategory>31</displayOrderInCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>3</biostatMet>
+    <exclusionTags>
+      <li>VREAC_ChargeSpeed</li>
+    </exclusionTags>
+  </VREAndroids.AndroidGeneDef>
+
+  <VREAndroids.AndroidGeneDef ParentName="VREA_SubroutineBase">
+    <defName>VREAC_EnergyTransfer</defName>
+    <label>energy transfer</label>
+    <description>Androids with this subroutine can share their reactor charge with another android. Part of the energy is lost in the process.</description>
+    <iconPath>VREAC/Gene_EnergyTransfer</iconPath>
+    <displayOrderInCategory>32</displayOrderInCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-2</biostatMet>
+  </VREAndroids.AndroidGeneDef>
+
+  <VREAndroids.AndroidGeneDef ParentName="VREA_SubroutineBase">
+    <defName>VREAC_Bioreactor</defName>
+    <label>bioreactor</label>
+    <description>Androids with this subroutine can consume ordinary food to recharge their reactor, needing 4 times the food a human needs to be full. Nutrient paste gives no charge. They can still use android stands.</description>
+    <iconPath>VREAC/Gene_Bioreactor</iconPath>
+    <displayOrderInCategory>33</displayOrderInCategory>
+    <biostatCpx>3</biostatCpx>
+    <biostatMet>-4</biostatMet>
+  </VREAndroids.AndroidGeneDef>
+
+</Defs>

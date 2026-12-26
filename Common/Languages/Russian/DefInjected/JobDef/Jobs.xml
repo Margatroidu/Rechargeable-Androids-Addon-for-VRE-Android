@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VREAC_ChargeAtStand.reportString>заряжается на стойке.</VREAC_ChargeAtStand.reportString>
+  <VREAC_CarryToStand.reportString>несёт TargetA на стойку.</VREAC_CarryToStand.reportString>
+</LanguageData>

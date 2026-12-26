@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThinkTreeDef[defName="MainColonistBehaviorCore"]/thinkRoot/subNodes/li/subNodes</xpath>
+    <value>
+      <li Class="VREAndroidsRecharge.JobGiver_ChargeAtStand"/>
+      <li Class="VREAndroidsRecharge.JobGiver_EatFuel"/>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/NeedDef[defName="VREA_ReactorPower"]/description</xpath>
+    <value>
+      <description>Charge of the android's battery, which is built into the reactor. It must be recharged regularly; otherwise, the android will not function.</description>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/*[defName="VREA_Power"]/description</xpath>
+    <value>
+      <description>Androids require a charged reactor to operate. It can be recharged at a powered android stand. Androids with no charge are unable to operate in any capacity.</description>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="VREA_AndroidStand"]/description</xpath>
+    <value>
+      <description>A wireless interface that recharges an android's reactor and allows it to rapidly free up consumed memory space.</description>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/VREAndroids.AndroidGeneDef[defName="VREA_SelfRecharge"]/label</xpath>
+    <value>
+      <label>self repair</label>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/VREAndroids.AndroidGeneDef[defName="VREA_SelfRecharge"]/description</xpath>
+    <value>
+      <description>Androids with this subroutine are capable of repairing themselves, at 90% of the speed of being repaired by someone else. The reactor drains five times faster while doing so.</description>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/VREAndroids.AndroidGeneDef[defName="VREA_SelfRecharge"]/iconPath</xpath>
+    <value>
+      <iconPath>VREAC/Gene_SelfRepair</iconPath>
+    </value>
+  </Operation>
+
+</Patch>

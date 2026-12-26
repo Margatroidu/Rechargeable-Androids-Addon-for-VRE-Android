@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VREAC_MakeBattery.label>сделать батарейку андроида</VREAC_MakeBattery.label>
+  <VREAC_MakeBattery.description>Изготовить одноразовую батарейку андроида.</VREAC_MakeBattery.description>
+  <VREAC_MakeBattery.jobString>Делает батарейку андроида.</VREAC_MakeBattery.jobString>
+  <VREAC_MakeBatteryAdvanced.label>сделать продвинутую батарейку андроида</VREAC_MakeBatteryAdvanced.label>
+  <VREAC_MakeBatteryAdvanced.description>Изготовить продвинутую батарейку андроида.</VREAC_MakeBatteryAdvanced.description>
+  <VREAC_MakeBatteryAdvanced.jobString>Делает продвинутую батарейку андроида.</VREAC_MakeBatteryAdvanced.jobString>
+</LanguageData>

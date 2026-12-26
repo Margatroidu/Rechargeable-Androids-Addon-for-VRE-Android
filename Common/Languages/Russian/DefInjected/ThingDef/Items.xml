@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VREAC_Battery.label>батарейка андроида</VREAC_Battery.label>
+  <VREAC_Battery.description>Одноразовый элемент питания. Восстанавливает 25% заряда реактора андроида.</VREAC_Battery.description>
+  <VREAC_Battery.comps.CompUsable.useLabel>Использовать одноразовую батарейку андроида</VREAC_Battery.comps.CompUsable.useLabel>
+  <VREAC_BatteryAdvanced.label>продвинутая батарейка андроида</VREAC_BatteryAdvanced.label>
+  <VREAC_BatteryAdvanced.description>Полностью восстанавливает заряд реактора и разгоняет приводы: +10% к передвижению и манипуляциям на 4 часа.</VREAC_BatteryAdvanced.description>
+  <VREAC_BatteryAdvanced.comps.CompUsable.useLabel>Использовать продвинутую одноразовую батарейку андроида</VREAC_BatteryAdvanced.comps.CompUsable.useLabel>
+  <VREA_AndroidStand.description>Беспроводной интерфейс, который заряжает реактор андроида и позволяет быстро освободить занятую память.</VREA_AndroidStand.description>
+</LanguageData>

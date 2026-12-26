@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VREAC_BatteryArchotech.label>архотек-батарейка андроида</VREAC_BatteryArchotech.label>
+  <VREAC_BatteryArchotech.description>Одноразовый элемент питания архотеков. Поддерживает реактор андроида полностью заряженным 16 дней и первые 4 дня разгоняет его: передвижение и манипуляции выше на 25%.</VREAC_BatteryArchotech.description>
+  <VREAC_BatteryArchotech.comps.CompUsable.useLabel>использовать архотек-батарейку</VREAC_BatteryArchotech.comps.CompUsable.useLabel>
+</LanguageData>

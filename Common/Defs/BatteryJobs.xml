@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <JobDef>
+    <defName>VREAC_UseBattery</defName>
+    <driverClass>VREAndroidsRecharge.JobDriver_UseBattery</driverClass>
+    <reportString>using android battery.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>VREAC_GiveBattery</defName>
+    <driverClass>VREAndroidsRecharge.JobDriver_GiveBattery</driverClass>
+    <reportString>giving a battery to TargetB.</reportString>
+  </JobDef>
+
+  <JobDef>
+    <defName>VREAC_TransferCharge</defName>
+    <driverClass>VREAndroidsRecharge.JobDriver_TransferCharge</driverClass>
+    <reportString>transferring charge to TargetA.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+</Defs>

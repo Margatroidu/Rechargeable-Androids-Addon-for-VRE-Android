@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VREAC.Charge>Recharge</VREAC.Charge>
+  <VREAC.FullyCharged>Already fully charged</VREAC.FullyCharged>
+  <VREAC.AlertDesc>These androids are running low on power. Make sure they have access to a free, powered android stand.</VREAC.AlertDesc>
+  <VREAC.AllowCharging>Allow charging</VREAC.AllowCharging>
+  <VREAC.AllowChargingDesc>Androids may recharge at this stand.</VREAC.AllowChargingDesc>
+  <VREAC.AllowMemory>Allow memory freeing</VREAC.AllowMemory>
+  <VREAC.AllowMemoryDesc>Androids may free up memory space at this stand.</VREAC.AllowMemoryDesc>
+  <VREAC.ChargingDisabled>Charging is disabled</VREAC.ChargingDisabled>
+  <VREAC.MemoryDisabled>Memory freeing is disabled</VREAC.MemoryDisabled>
+  <VREAC.OnlyAndroids>Only androids can use this</VREAC.OnlyAndroids>
+  <VREAC.SelfRepairNeedsSubroutine>This android needs the self repair subroutine to repair itself.</VREAC.SelfRepairNeedsSubroutine>
+  <VREAC.GiveBattery>Give {0} a battery ({1})</VREAC.GiveBattery>
+  <VREAC.TransferCharge>Transfer charge to {0}</VREAC.TransferCharge>
+  <VREAC.TransferTooLow>Not enough charge to share</VREAC.TransferTooLow>
+  <VREAC.EatFuel>Consume {0} (bioreactor)</VREAC.EatFuel>
+</LanguageData>

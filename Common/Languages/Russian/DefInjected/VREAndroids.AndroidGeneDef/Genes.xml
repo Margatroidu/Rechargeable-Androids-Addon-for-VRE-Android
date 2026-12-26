@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VREA_Power.description>Для работы андроиду нужен заряженный реактор. Он заряжается на стойке андроида с электричеством. Без заряда андроид не способен ни на что.</VREA_Power.description>
+  <VREAC_FastCharge.label>быстрая зарядка</VREAC_FastCharge.label>
+  <VREAC_FastCharge.description>Андроид с этой подпрограммой заряжается на стойке в два раза быстрее.</VREAC_FastCharge.description>
+  <VREAC_SlowCharge.label>медленная зарядка</VREAC_SlowCharge.label>
+  <VREAC_SlowCharge.description>Андроид с этой подпрограммой заряжается на стойке в два раза медленнее, высвобождая ресурсы для других систем.</VREAC_SlowCharge.description>
+  <VREA_SelfRecharge.label>саморемонт</VREA_SelfRecharge.label>
+  <VREA_SelfRecharge.description>Андроид с этой подпрограммой может чинить себя сам, со скоростью 90% от обычной. Во время саморемонта реактор разряжается в пять раз быстрее.</VREA_SelfRecharge.description>
+  <VREAC_EnergyTransfer.label>передача заряда</VREAC_EnergyTransfer.label>
+  <VREAC_EnergyTransfer.description>Андроид с этой подпрограммой может поделиться зарядом реактора с другим андроидом. Часть энергии при этом теряется.</VREAC_EnergyTransfer.description>
+  <VREAC_Bioreactor.label>биореактор</VREAC_Bioreactor.label>
+  <VREAC_Bioreactor.description>Андроид с этой подпрограммой может заряжать реактор обычной едой: еды на полный заряд нужно 4 раза больше, чем человеку. Питательная паста не даёт заряда. Стойкой андроида он тоже может пользоваться.</VREAC_Bioreactor.description>
+</LanguageData>

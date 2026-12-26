@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VREAC_EternalCharge.label>архотек-заряд</VREAC_EternalCharge.label>
+  <VREAC_EternalCharge.description>Архотек-батарейка поддерживает реактор андроида полностью заряженным.</VREAC_EternalCharge.description>
+  <VREAC_ArchotechOverclock.label>архотек-разгон</VREAC_ArchotechOverclock.label>
+  <VREAC_ArchotechOverclock.description>Всплеск энергии архотеков: у андроида улучшены передвижение и манипуляции.</VREAC_ArchotechOverclock.description>
+</LanguageData>

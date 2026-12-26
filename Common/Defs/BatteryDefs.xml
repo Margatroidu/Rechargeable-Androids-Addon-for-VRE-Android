@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>VREAC_Battery</defName>
+    <label>android battery</label>
+    <description>A single-use cell that restores a 25% of an android charge.</description>
+    <graphicData>
+      <texPath>VREAC/Battery</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+	<orderedTakeGroup>VREAC_Batteries</orderedTakeGroup>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>60</MarketValue>
+      <Mass>0.3</Mass>
+    </statBases>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+	<ingestible>
+		<drugCategory>Medical</drugCategory>
+		<foodType>Processed</foodType>
+		<preferability>NeverForNutrition</preferability>
+		<showIngestFloatOption>false</showIngestFloatOption>
+	</ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>2000</listOrder>
+      </li>
+      <li Class="CompProperties_Usable">
+        <compClass>CompUsable</compClass>
+        <useJob>UseItem</useJob>
+        <useLabel>Use android battery</useLabel>
+        <useDuration>120</useDuration>
+      </li>
+      <li Class="VREAndroidsRecharge.CompProperties_AndroidBattery">
+        <charge>0.25</charge>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>VREAC_BatteryAdvanced</defName>
+    <label>advanced android battery</label>
+    <description>A single-use cell that fully restores an android charge and overclocks its motors, raising moving and manipulation by 10% for 4 hours.</description>
+    <graphicData>
+      <texPath>VREAC/BatteryAdvanced</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+	<orderedTakeGroup>VREAC_Batteries</orderedTakeGroup>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>320</MarketValue>
+      <Mass>0.3</Mass>
+    </statBases>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+	<ingestible>
+		<drugCategory>Medical</drugCategory>
+		<foodType>Processed</foodType>
+		<preferability>NeverForNutrition</preferability>
+		<showIngestFloatOption>false</showIngestFloatOption>
+	</ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>2001</listOrder>
+      </li>
+      <li Class="CompProperties_Usable">
+        <compClass>CompUsable</compClass>
+        <useJob>UseItem</useJob>
+        <useLabel>Use advanced android battery</useLabel>
+        <useDuration>120</useDuration>
+      </li>
+      <li Class="VREAndroidsRecharge.CompProperties_AndroidBattery">
+        <charge>1</charge>
+        <hediff>VREAC_BatteryBoost</hediff>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>VREAC_MakeBattery</defName>
+    <label>make android battery</label>
+    <description>Make android battery.</description>
+    <jobString>Making android battery.</jobString>
+    <workAmount>800</workAmount>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>25</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>ComponentIndustrial</li>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <VREAC_Battery>1</VREAC_Battery>
+    </products>
+    <recipeUsers>
+      <li>TableMachining</li>
+      <li>FabricationBench</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>VREAC_MakeBatteryAdvanced</defName>
+    <label>make advanced android battery</label>
+    <description>Make advanced android battery.</description>
+    <jobString>Making advanced android battery.</jobString>
+    <workAmount>1600</workAmount>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>50</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>ComponentSpacer</li>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <VREAC_BatteryAdvanced>1</VREAC_BatteryAdvanced>
+    </products>
+    <recipeUsers>
+      <li>FabricationBench</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <HediffDef>
+    <defName>VREAC_BatteryBoost</defName>
+    <label>battery overclock</label>
+    <description>An advanced battery is temporarily overclocking this android's motors.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.5, 0.9, 1.0)</defaultLabelColor>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>10000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.1</offset>
+          </li>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>0.1</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <modExtensions>
+      <li Class="VREAndroids.AndroidSettingsExtension">
+        <androidCanCatchIt>true</androidCanCatchIt>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+</Defs>

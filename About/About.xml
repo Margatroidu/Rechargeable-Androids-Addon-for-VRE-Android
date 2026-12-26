@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Rechargeable Androids (Addon for VRE - Android)</name>
+  <author>margatroidu</author>
+  <packageId>margatroidu.vreandroidrechargeable</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+		<packageId>brrainz.harmony</packageId>
+		<displayName>Harmony</displayName>
+		<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+		<packageId>vanillaracesexpanded.android</packageId>
+		<displayName>Vanilla Races Expanded - Android</displayName>
+		<downloadUrl>https://steamcommunity.com/workshop/filedetails/?id=2975771801</downloadUrl>
+		<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2975771801</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>vanillaracesexpanded.android</li>
+  </loadAfter>
+  <description>Android reactors no longer need to be replaced: androids recharge at a powered android stand.
+
+A full charge lasts 3 days and charging from empty takes 8 hours.</description>
+</ModMetaData>

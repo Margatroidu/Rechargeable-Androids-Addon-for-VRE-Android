@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VREAC_UseBattery.reportString>использует батарейку.</VREAC_UseBattery.reportString>
+  <VREAC_GiveBattery.reportString>даёт батарейку: TargetB.</VREAC_GiveBattery.reportString>
+  <VREAC_TransferCharge.reportString>передаёт заряд: TargetA.</VREAC_TransferCharge.reportString>
+</LanguageData>

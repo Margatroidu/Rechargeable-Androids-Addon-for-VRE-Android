@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Add-on settings. Restart the game after changing them. -->
+  <VREAndroidsRecharge.RechargeSettingsDef>
+    <defName>VREAC_Settings</defName>
+    <!-- How many in-game days a full charge lasts -->
+    <daysPerCharge>3</daysPerCharge>
+    <!-- How many in-game hours charging from 0% to 100% takes -->
+    <hoursToCharge>8</hoursToCharge>
+    <!-- Charging speed multipliers for the "fast charging" and "slow charging" subroutines -->
+    <fastChargeSpeed>2</fastChargeSpeed>
+    <slowChargeSpeed>0.5</slowChargeSpeed>
+    <!-- How many times slower an android repairs itself (1.111 = 90% of the normal speed) -->
+    <selfRepairSlowdown>1.111</selfRepairSlowdown>
+    <!-- How many times faster the reactor drains while an android repairs itself -->
+    <selfRepairDrain>5</selfRepairDrain>
+    <!-- true: only androids with the "self repair" subroutine can repair themselves.
+         false: all of them can, as in the original (the slowdown applies either way) -->
+    <selfRepairNeedsSubroutine>true</selfRepairNeedsSubroutine>
+    <!-- Charge level at which an android goes to recharge on its own (0.1 = 10%) -->
+    <autoChargeAt>0.1</autoChargeAt>
+    <!-- Charge level below which the red alert appears (0.05 = 5%) -->
+    <alertBelow>0.05</alertBelow>
+    <!-- Stand power draw in watts: while charging and while idle -->
+    <chargingPower>800</chargingPower>
+    <idlePower>40</idlePower>
+    <!-- How often, in in-game days, an android drops waste (15 = one quadrum, a month).
+         0 disables it. Amount: 5, with the Extra waste gene 15, with the Zero waste gene 0 -->
+    <wasteEveryDays>15</wasteEveryDays>
+    <!-- true: power efficiency genes speed up or slow down the drain, as in the original.
+         false: every android's charge lasts exactly daysPerCharge -->
+    <useGeneEfficiency>true</useGeneEfficiency>
+    <!-- true: fast drain also applies off the map (in caravans).
+         false: off the map the drain is slow, as in the original -->
+    <fastDrainOffMap>true</fastDrainOffMap>
+    <!-- Charge transfer: the share that reaches the recipient (0.7 = 70%) -->
+    <transferEfficiency>0.7</transferEfficiency>
+    <!-- How much charge the donor always keeps (0.2 = 20%) -->
+    <transferDonorReserve>0.2</transferDonorReserve>
+    <!-- How many in-game hours the recipient would need to gain 100% (the donor spends more because of losses) -->
+    <transferHours>4</transferHours>
+    <!-- Bioreactor: nutrition per full charge. A normal pawn needs 1.0 to be full, an android five times that.
+         A simple meal or packaged survival meal (0.9) gives 18%. Nutrient paste gives nothing -->
+    <bioNutritionPerCharge>4</bioNutritionPerCharge>
+    <!-- At what charge a bioreactor android goes to eat on its own (0.3 = 30%) -->
+    <bioEatAt>0.3</bioEatAt>
+  </VREAndroidsRecharge.RechargeSettingsDef>
+
+  <JobDef>
+    <defName>VREAC_ChargeAtStand</defName>
+    <driverClass>VREAndroidsRecharge.JobDriver_ChargeAtStand</driverClass>
+    <reportString>charging at android stand.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>VREAC_CarryToStand</defName>
+    <driverClass>VREAndroidsRecharge.JobDriver_CarryToStand</driverClass>
+    <reportString>carrying TargetA to android stand.</reportString>
+  </JobDef>
+
+  <WorkGiverDef>
+    <defName>VREAC_CarryToStand</defName>
+    <label>carry depleted androids to android stands</label>
+    <giverClass>VREAndroidsRecharge.WorkGiver_CarryToStand</giverClass>
+    <workType>Doctor</workType>
+    <priorityInType>105</priorityInType>
+    <emergency>true</emergency>
+    <verb>carry to android stand</verb>
+    <gerund>carrying to android stand</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+
+</Defs>

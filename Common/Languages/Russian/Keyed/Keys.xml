@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VREAC.Charge>Зарядиться</VREAC.Charge>
+  <VREAC.FullyCharged>Уже полностью заряжен</VREAC.FullyCharged>
+  <VREAC.AlertDesc>У этих андроидов заканчивается заряд. Убедитесь, что им доступна свободная стойка андроида с электричеством.</VREAC.AlertDesc>
+  <VREAC.AllowCharging>Разрешить зарядку</VREAC.AllowCharging>
+  <VREAC.AllowChargingDesc>Андроиды могут заряжаться на этой стойке.</VREAC.AllowChargingDesc>
+  <VREAC.AllowMemory>Разрешить освобождение памяти</VREAC.AllowMemory>
+  <VREAC.AllowMemoryDesc>Андроиды могут освобождать занятую память на этой стойке.</VREAC.AllowMemoryDesc>
+  <VREAC.ChargingDisabled>Зарядка запрещена</VREAC.ChargingDisabled>
+  <VREAC.MemoryDisabled>Освобождение памяти запрещено</VREAC.MemoryDisabled>
+  <VREAC.OnlyAndroids>Только для андроидов</VREAC.OnlyAndroids>
+  <VREAC.SelfRepairNeedsSubroutine>Чтобы чинить себя, андроиду нужна подпрограмма «саморемонт».</VREAC.SelfRepairNeedsSubroutine>
+  <VREAC.GiveBattery>Дать батарейку: {0} ({1})</VREAC.GiveBattery>
+  <VREAC.TransferCharge>Передать заряд: {0}</VREAC.TransferCharge>
+  <VREAC.TransferTooLow>Недостаточно заряда для передачи</VREAC.TransferTooLow>
+  <VREAC.EatFuel>Употребить {0} (биореактор)</VREAC.EatFuel>
+</LanguageData>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>VREAC_BatteryArchotech</defName>
+    <label>archotech android battery</label>
+    <description>A single-use archotech cell. It keeps an android's reactor fully charged for 16 days and overclocks it for the first 4 days, raising moving and manipulation by 25%.</description>
+    <techLevel>Archotech</techLevel>
+    <graphicData>
+      <texPath>VREAC/BatteryArchotech</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>800</MarketValue>
+      <Mass>0.3</Mass>
+    </statBases>
+    <thingCategories>
+      <li>Artifacts</li>
+    </thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <compClass>CompUsable</compClass>
+        <useJob>UseItem</useJob>
+        <useLabel>Use archotech android battery</useLabel>
+        <useDuration>120</useDuration>
+      </li>
+      <li Class="VREAndroidsRecharge.CompProperties_AndroidBattery">
+        <charge>1</charge>
+        <hediff>VREAC_EternalCharge</hediff>
+        <bonusHediff>VREAC_ArchotechOverclock</bonusHediff>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>VREAC_EternalCharge</defName>
+    <label>archotech charge</label>
+    <description>An archotech battery keeps this android's reactor fully charged.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.6, 1.0, 0.8)</defaultLabelColor>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <!-- 16 in-game days = 16 * 60000 -->
+        <disappearsAfterTicks>960000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="VREAndroids.AndroidSettingsExtension">
+        <androidCanCatchIt>true</androidCanCatchIt>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>VREAC_ArchotechOverclock</defName>
+    <label>archotech overclock</label>
+    <description>A surge of archotech energy improves this android's moving and manipulation.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.6, 1.0, 0.8)</defaultLabelColor>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <!-- 4 in-game days = 4 * 60000 -->
+        <disappearsAfterTicks>240000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.25</offset>
+          </li>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>0.25</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <modExtensions>
+      <li Class="VREAndroids.AndroidSettingsExtension">
+        <androidCanCatchIt>true</androidCanCatchIt>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+</Defs>
